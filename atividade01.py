@@ -1,3 +1,7 @@
+
+# João Lucas Silva Santos
+# Maria Luisa Santos Oliveira
+
 import os
 os.system("cls || clear")
 import time
